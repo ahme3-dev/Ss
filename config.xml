@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.ert.game" version="1.0.0" xmlns="http://www.w3.org/ns/widgets">
+    <name>ERT Game</name>
+    <description>My Horror Game</description>
+    <author email="dev@ert.com" href="http://ert.com">XA7X13</author>
+    <content src="index.html" />
+    <access origin="*" />
+    <icon src="icon.png" />
+</widget>

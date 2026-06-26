@@ -1,0 +1,23 @@
+{
+  "name": "com.ert.game",
+  "displayName": "ERT Game",
+  "version": "1.0.0",
+  "description": "My Game Project",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecosystem:cordova"
+  ],
+  "author": "XA7X13",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "cordova-android": "^12.0.0"
+  },
+  "cordova": {
+    "platforms": [
+      "android"
+    ]
+  }
+}
